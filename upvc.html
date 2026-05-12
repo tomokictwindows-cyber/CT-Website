@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPVC — CT International Aluminum Corp</title>
+  <link rel="stylesheet" href="css/style.css?v=7" />
+</head>
+<body>
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="nav-logo">
+        <img src="images/ctweblogo.svg" alt="CT International Aluminum Corp" class="nav-logo-img" />
+      </a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html" class="active">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
+
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="products.html">Products</a><span>/</span><span>UPVC</span></div>
+      <h1>UPVC</h1>
+      <p>High-performance UPVC window and door systems offering superior thermal insulation and low maintenance.</p>
+    </div>
+  </section>
+
+  <section class="section"><div class="container">
+    <div class="section-header">
+      <span class="section-tag">UPVC Systems</span>
+      <h2>Gealan-Linear Series</h2>
+    </div>
+    <!-- Gealan-Linear Slideshows -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:56px;">
+
+      <!-- Window Slideshow -->
+      <div>
+        <div style="position:relative;border-radius:12px;overflow:hidden;background:#f0f0f0;">
+          <div id="winSlides">
+            <div class="win-slide" style="display:block;">
+              <img src="images/gealan-casement.png" alt="Gealan-Linear Window" style="width:100%;height:420px;object-fit:cover;display:block;" />
+            </div>
+            <div class="win-slide" style="display:none;">
+              <img src="images/gealan-linear-11.jpg" alt="Gealan-Linear Window" style="width:100%;height:420px;object-fit:cover;display:block;" />
+            </div>
+          </div>
+          <button onclick="winPrev()" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;border-radius:50%;width:38px;height:38px;font-size:1rem;cursor:pointer;z-index:2;">&#8592;</button>
+          <button onclick="winNext()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;border-radius:50%;width:38px;height:38px;font-size:1rem;cursor:pointer;z-index:2;">&#8594;</button>
+        </div>
+        <p style="text-align:center;margin-top:12px;font-size:0.85rem;font-weight:600;color:#555;letter-spacing:0.06em;text-transform:uppercase;">Gealan-Linear Window</p>
+        <div style="display:flex;justify-content:center;gap:8px;margin-top:8px;">
+          <button id="wdot0" onclick="winGo(0)" style="width:10px;height:10px;border-radius:50%;border:none;background:var(--orange);cursor:pointer;padding:0;"></button>
+          <button id="wdot1" onclick="winGo(1)" style="width:10px;height:10px;border-radius:50%;border:none;background:#ccc;cursor:pointer;padding:0;"></button>
+        </div>
+      </div>
+
+      <!-- Door Slideshow -->
+      <div>
+        <div style="position:relative;border-radius:12px;overflow:hidden;background:#f0f0f0;">
+          <div id="doorSlides">
+            <div class="door-slide" style="display:block;">
+              <img src="images/gealan-patio-door.png" alt="Gealan-Linear Door" style="width:100%;height:420px;object-fit:contain;background:#f0f0f0;display:block;" />
+            </div>
+            <div class="door-slide" style="display:none;">
+              <img src="images/dsc03079-door.jpg" alt="Gealan-Linear Door" style="width:100%;height:420px;object-fit:cover;display:block;" />
+            </div>
+          </div>
+          <button onclick="doorPrev()" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;border-radius:50%;width:38px;height:38px;font-size:1rem;cursor:pointer;z-index:2;">&#8592;</button>
+          <button onclick="doorNext()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;border-radius:50%;width:38px;height:38px;font-size:1rem;cursor:pointer;z-index:2;">&#8594;</button>
+        </div>
+        <p style="text-align:center;margin-top:12px;font-size:0.85rem;font-weight:600;color:#555;letter-spacing:0.06em;text-transform:uppercase;">Gealan-Linear Door</p>
+        <div style="display:flex;justify-content:center;gap:8px;margin-top:8px;">
+          <button id="ddot0" onclick="doorGo(0)" style="width:10px;height:10px;border-radius:50%;border:none;background:var(--orange);cursor:pointer;padding:0;"></button>
+          <button id="ddot1" onclick="doorGo(1)" style="width:10px;height:10px;border-radius:50%;border:none;background:#ccc;cursor:pointer;padding:0;"></button>
+        </div>
+      </div>
+
+    </div>
+
+    <script>
+      // Window slideshow
+      var wIdx = 0, wSlides = document.querySelectorAll('.win-slide'), wDots = [document.getElementById('wdot0'), document.getElementById('wdot1')];
+      function winShow(n){ wSlides.forEach(function(s){s.style.display='none';}); wDots.forEach(function(d){d.style.background='#ccc';}); wIdx=(n+wSlides.length)%wSlides.length; wSlides[wIdx].style.display='block'; wDots[wIdx].style.background='var(--orange)'; }
+      function winNext(){ winShow(wIdx+1); } function winPrev(){ winShow(wIdx-1); } function winGo(n){ winShow(n); }
+      // Door slideshow
+      var dIdx = 0, dSlides = document.querySelectorAll('.door-slide'), dDots = [document.getElementById('ddot0'), document.getElementById('ddot1')];
+      function doorShow(n){ dSlides.forEach(function(s){s.style.display='none';}); dDots.forEach(function(d){d.style.background='#ccc';}); dIdx=(n+dSlides.length)%dSlides.length; dSlides[dIdx].style.display='block'; dDots[dIdx].style.background='var(--orange)'; }
+      function doorNext(){ doorShow(dIdx+1); } function doorPrev(){ doorShow(dIdx-1); } function doorGo(n){ doorShow(n); }
+    </script>
+
+    <!-- Description & CTA -->
+    <div style="max-width:720px;margin:48px auto 0;text-align:center;">
+      <p style="font-size:1.05rem;color:#444;line-height:1.8;">Gealan-Linear is your next solution for windows, French and front doors. Featuring a clear cut, 90 degree angular design that has a refreshingly timeless effect, while keeping with contemporary architectural language. Perfect for renovations, refurbishments and new buildings - stable in value and durable.</p>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:32px;display:inline-block;">Inquire Now</a>
+    </div>
+
+  </div></section>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><span class="footer-logo"><span class="logo-ct">CT</span> International Aluminum Corp</span><p>Premium aluminum solutions.</p></div><div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-map"><h4>Location</h4><iframe src="https://maps.google.com/maps?q=71+E+Industry+Ct,+Deer+Park,+NY+11729&output=embed" width="100%" height="155" style="border:0;border-radius:6px;opacity:0.85;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="footer-contact"><h4>Contact</h4><p>71 E Industry Ct<br>Deer Park, NY 11729</p><p>Tel: <a href="tel:+16319408188">(631) 940-8188</a><br>Fax: (631) 940-8190</p><p><a href="mailto:salesctwindows@gmail.com">salesctwindows@gmail.com</a></p></div></div><div class="footer-bottom"><p>&copy; 2026 CT International Aluminum Corp. All rights reserved.</p></div></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

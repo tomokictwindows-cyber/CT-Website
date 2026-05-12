@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SL4200 Pocket Sliding Door — CT International Aluminum Corp</title>
+  <link rel="stylesheet" href="css/style.css?v=7" />
+</head>
+<body>
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="nav-logo">
+        <img src="images/ctweblogo.svg" alt="CT International Aluminum Corp" class="nav-logo-img" />
+      </a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html" class="active">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
+
+  <section class="product-detail">
+    <div class="container">
+      <a href="doors.html" class="back-link">← Back to Doors</a>
+      <div class="product-detail-grid">
+        <div class="product-detail-img" style="aspect-ratio:unset;background:none;padding:0;border-radius:var(--radius-lg);position:relative;margin-top:60px;">
+          <div class="prod-slideshow">
+            <div class="prod-slide active"><img src="images/sl4200-1.png" alt="SL4200 Pocket Sliding Door" style="width:100%;height:auto;max-height:940px;object-fit:contain;display:block;" /></div>
+            <div class="prod-slide"><img src="images/sl4200-2.png" alt="SL4200 Pocket Sliding Door 2" style="width:100%;height:auto;max-height:940px;object-fit:contain;display:block;" /></div>
+            <button class="prod-prev" onclick="prodSlide(this,-1)">&#8249;</button>
+            <button class="prod-next" onclick="prodSlide(this,1)">&#8250;</button>
+          </div>
+        </div>
+        <div>
+          <div class="product-detail-code">SL4200</div>
+          <h1 class="product-detail-name">SL4200 Pocket Sliding Door</h1>
+          <p class="product-detail-desc">The SL4200 Pocket Sliding Door is designed for indoor applications such as closet doors and room dividers. The door panel retracts completely into a concealed wall cavity, disappearing entirely when open and maximizing usable space. The precision aluminum track and roller system ensure smooth operation across a range of panel sizes.</p>
+          <div class="product-features">
+            <h4>Key Features</h4>
+            <div class="feature-list">
+              <div class="feature-item"><div class="feature-dot"></div><span>Panel retracts fully into wall cavity for completely unobstructed openings</span></div>
+              <div class="feature-item"><div class="feature-dot"></div><span>Precision stainless steel roller system for smooth operation</span></div>
+              <div class="feature-item"><div class="feature-dot"></div><span>Low profile track option available for barrier-free threshold crossing</span></div>
+              <div class="feature-item"><div class="feature-dot"></div><span>Accommodates large glass panels for expansive, light-filled openings</span></div>
+            </div>
+          </div>
+          <div class="product-finishes">
+            <h4>Available Finishes</h4>
+            <div class="finish-tags">
+              <span class="finish-tag">Clear Anodize</span>
+              <span class="finish-tag">Dark Bronze Anodize</span>
+              <span class="finish-tag">Paint Bronze</span>
+              <span class="finish-tag">Paint White</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;"><a href="contact.html" class="btn btn-primary">Request a Quote</a><a href="#" class="btn btn-outline" style="color:var(--black);border-color:rgba(0,0,0,0.25);" target="_blank">View Drawing</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><span class="footer-logo"><span class="logo-ct">CT</span> International Aluminum Corp</span><p>Premium aluminum solutions.</p></div><div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-map"><h4>Location</h4><iframe src="https://maps.google.com/maps?q=71+E+Industry+Ct,+Deer+Park,+NY+11729&output=embed" width="100%" height="155" style="border:0;border-radius:6px;opacity:0.85;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="footer-contact"><h4>Contact</h4><p>71 E Industry Ct<br>Deer Park, NY 11729</p><p>Tel: <a href="tel:+16319408188">(631) 940-8188</a><br>Fax: (631) 940-8190</p><p><a href="mailto:salesctwindows@gmail.com">salesctwindows@gmail.com</a></p></div></div><div class="footer-bottom"><p>&copy; 2026 CT International Aluminum Corp. All rights reserved.</p></div></div></footer>
+  <script src="js/main.js"></script>
+  <script>
+    function prodSlide(btn, dir) {
+      const ss = btn.closest('.prod-slideshow');
+      const slides = ss.querySelectorAll('.prod-slide');
+      let cur = [...slides].findIndex(s => s.classList.contains('active'));
+      slides[cur].classList.remove('active');
+      slides[(cur + dir + slides.length) % slides.length].classList.add('active');
+    }
+  </script>
+</body>
+</html>

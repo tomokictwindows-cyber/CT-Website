@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Specifications — CT International Aluminum Corp</title>
+  <link rel="stylesheet" href="css/style.css?v=7" />
+  <style>
+    /* ── Specs page nav bar ── */
+    .specs-subnav {
+      position: sticky;
+      top: 64px;
+      z-index: 90;
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.10);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .specs-subnav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .specs-subnav a {
+      display: inline-block;
+      padding: 10px 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #555;
+      text-decoration: none;
+      border-bottom: 3px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+      white-space: nowrap;
+    }
+    .specs-subnav a:hover {
+      color: var(--primary, #1a6fc4);
+      border-bottom-color: var(--primary, #1a6fc4);
+    }
+    .specs-subnav-sep {
+      color: #ccc;
+      font-size: 0.85rem;
+      padding: 0 2px;
+      user-select: none;
+    }
+
+    /* ── Category heading ── */
+    .specs-category {
+      padding: 56px 0 0;
+    }
+    .specs-category-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--primary, #1a6fc4);
+      border-bottom: 2px solid var(--primary, #1a6fc4);
+      padding-bottom: 8px;
+      margin-bottom: 32px;
+    }
+
+    /* ── Product block ── */
+    .specs-product {
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.09);
+      border-radius: 10px;
+      padding: 28px 32px 24px;
+      margin-bottom: 28px;
+      scroll-margin-top: 130px;
+    }
+    .specs-product-code {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--primary, #1a6fc4);
+      margin-bottom: 4px;
+    }
+    .specs-product-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 0 0 20px;
+      color: #111;
+    }
+
+    /* ── Specs table ── */
+    .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+    }
+    .specs-table tr:nth-child(odd) td {
+      background: #f6f8fb;
+    }
+    .specs-table tr:nth-child(even) td {
+      background: #fff;
+    }
+    .specs-table td {
+      padding: 9px 14px;
+      vertical-align: top;
+      border: 1px solid rgba(0,0,0,0.07);
+      line-height: 1.45;
+    }
+    .specs-table td:first-child {
+      font-weight: 700;
+      width: 36%;
+      color: #333;
+    }
+    .specs-table td:last-child {
+      color: #444;
+    }
+
+    /* ── Footer links in product block ── */
+    .specs-product-links {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+    .specs-product-links a {
+      font-size: 0.83rem;
+      color: var(--primary, #1a6fc4);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .specs-product-links a:hover {
+      text-decoration: underline;
+    }
+    .specs-product-links .back-top {
+      color: #888;
+      font-weight: 500;
+    }
+
+    /* ── Page hero tweak ── */
+    .page-hero {
+      padding: 64px 0 48px;
+    }
+
+    @media (max-width: 640px) {
+      .specs-product {
+        padding: 20px 16px 18px;
+      }
+      .specs-table td:first-child {
+        width: 44%;
+      }
+      .specs-subnav-inner {
+        padding: 0 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="nav-logo">
+        <img src="images/ctweblogo.svg" alt="CT International Aluminum Corp" class="nav-logo-img" />
+      </a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html" class="active">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="breadcrumb"><a href="products.html">Products</a> / Specifications</div>
+      <h1>Product Specifications</h1>
+      <p>Detailed technical data for all CT International Aluminum Corp product series.</p>
+    </div>
+  </section>
+
+  <!-- Sticky category nav -->
+  <nav class="specs-subnav" id="specsTopNav">
+    <div class="specs-subnav-inner">
+      <a href="#cat-windows">Windows</a>
+      <span class="specs-subnav-sep">|</span>
+      <a href="#cat-doors">Doors</a>
+      <span class="specs-subnav-sep">|</span>
+      <a href="#cat-storefront">Storefront</a>
+      <span class="specs-subnav-sep">|</span>
+      <a href="#cat-curtainwall">Curtain Wall</a>
+      <span class="specs-subnav-sep">|</span>
+      <a href="#cat-handrail">Handrail</a>
+      <span class="specs-subnav-sep">|</span>
+      <a href="#cat-louvers">Louvers</a>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-bottom:80px;">
+
+    <!-- ═══════════════════════════════════════ WINDOWS ═══ -->
+    <div class="specs-category" id="cat-windows">
+      <div class="specs-category-title">Windows</div>
+
+      <!-- AW2500 -->
+      <div class="specs-product" id="aw2500">
+        <div class="specs-product-code">AW2500</div>
+        <h2 class="specs-product-name">AW2500 Awning Window</h2>
+        <div style="margin-top:24px;">
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Main Frame Construction</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Frame is thermally broken using high-density polyurethane.</li>
+            <li>Constructed from 0.080" nominal wall thickness 6063-T5 aluminum alloy with a 2-½" frame depth.</li>
+            <li>Corners are mitered, anchors reinforced, hydraulically crimped, and back-sealed with small-joint seam sealer.</li>
+            <li>Equal leg frame provided as standard.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Vent Frame Construction</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Vent sash members are fabricated from 0.080" nominal wall thickness 6063-T5 aluminum alloy.</li>
+            <li>Incorporates poured and debridged polyurethane thermal barrier.</li>
+            <li>Corners are mitered, reinforced, hydraulically crimped, and sealed with small-joint seam sealer for improved structural rigidity.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Weather Stripping</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Each window is dual weather-stripped with two-bulb gaskets for air and water infiltration resistance.</li>
+            <li>Two weep slots per vent frame allow effective water drainage through the system.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Screens</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Screen frames are extruded 6063-T5 aluminum alloy.</li>
+            <li>Standard infill consists of 18x16 fiberglass mesh for optimal visibility and durability.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Thermal Barrier</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>All frames and vents are thermally broken using a poured high-density polyurethane barrier.</li>
+            <li>Reduces conductive heat transfer and limits condensation along interior surfaces.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Hardware</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Locking cam handles, access-controlled locks, and keepers fabricated from cast white bronze.</li>
+            <li>Four-bar hinges manufactured from stainless steel for corrosion resistance.</li>
+            <li>Butt hinges produced from extruded aluminum or cast white bronze.</li>
+            <li>Roto operators supplied with lift-lock mechanisms for secure operation.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Glazing</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Windows are inside-glazed with an extruded aluminum snap-in glazing bead.</li>
+            <li>Accommodates glazing thicknesses from ¼" to 1".</li>
+            <li>Design allows ease of glass replacement and consistent pressure distribution.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Receptor System / Sill Starter</h4>
+          <ul style="list-style:disc;padding-left:20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;margin-bottom:20px;">
+            <li>Two-part extruded thermal-break aluminum receptor system and sill starter are available.</li>
+            <li>Optional F-clip provided for simplified installation and system alignment.</li>
+          </ul>
+
+          <h4 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange);margin-bottom:10px;">Performance Data</h4>
+          <table style="width:100%;border-collapse:collapse;font-size:0.9rem;margin-bottom:20px;">
+            <tr style="background:#f7f7f7;"><td style="padding:10px 14px;font-weight:600;width:50%;">AAMA Rating</td><td style="padding:10px 14px;">AW-PG60</td></tr>
+            <tr><td style="padding:10px 14px;font-weight:600;">Air Infiltration</td><td style="padding:10px 14px;">&lt;0.03 CFM/SF @ 6.24 PSF</td></tr>
+            <tr style="background:#f7f7f7;"><td style="padding:10px 14px;font-weight:600;">Water</td><td style="padding:10px 14px;">No leakage @ 15 PSF</td></tr>
+            <tr><td style="padding:10px 14px;font-weight:600;">Structural</td><td style="padding:10px 14px;">±90.0 PSF</td></tr>
+            <tr style="background:#f7f7f7;"><td style="padding:10px 14px;font-weight:600;">Forced Entry</td><td style="padding:10px 14px;">NO ENTRY @ Grade 10 (F588)</td></tr>
+          </table>
+
+        </div>
+        <div class="specs-product-links">
+          <a href="aw2500.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- CM2500 -->
+      <div class="specs-product" id="cm2500">
+        <div class="specs-product-code">CM2500</div>
+        <h2 class="specs-product-name">CM2500 Casement Window</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>2-1/2"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Width</td><td>36"</td></tr>
+          <tr><td>Maximum Height</td><td>72"</td></tr>
+          <tr><td>Glazing</td><td>3/4" or 1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Air Infiltration</td><td>≤0.30 cfm/ft² at 1.57 psf (AAMA/WDMA)</td></tr>
+          <tr><td>Water Resistance</td><td>15% DP (AAMA 501.1)</td></tr>
+          <tr><td>Design Pressure</td><td>±40 psf</td></tr>
+          <tr><td>Operation</td><td>Side-hinged outswing with crank operator</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="cm2500.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- PW2500 -->
+      <div class="specs-product" id="pw2500">
+        <div class="specs-product-code">PW2500</div>
+        <h2 class="specs-product-name">PW2500 Fixed Window</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>2-1/2"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Width</td><td>96"</td></tr>
+          <tr><td>Maximum Height</td><td>120"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Design Pressure</td><td>±50 psf</td></tr>
+          <tr><td>Operation</td><td>Fixed / non-operable</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="pw2500.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- HP2500 -->
+      <div class="specs-product" id="hp2500">
+        <div class="specs-product-code">HP2500</div>
+        <h2 class="specs-product-name">HP2500 Hopper Window</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>2-1/2"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Width</td><td>48"</td></tr>
+          <tr><td>Maximum Height</td><td>36"</td></tr>
+          <tr><td>Glazing</td><td>3/4" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Air Infiltration</td><td>≤0.30 cfm/ft² at 1.57 psf (AAMA/WDMA)</td></tr>
+          <tr><td>Operation</td><td>Bottom-hinged inswing (hopper style)</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="hp2500.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- TT3000 -->
+      <div class="specs-product" id="tt3000">
+        <div class="specs-product-code">TT3000</div>
+        <h2 class="specs-product-name">TT3000 Tilt &amp; Turn Window</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>3"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Width</td><td>48"</td></tr>
+          <tr><td>Maximum Height</td><td>72"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Air Infiltration</td><td>≤0.10 cfm/ft² at 1.57 psf (AAMA/WDMA)</td></tr>
+          <tr><td>Design Pressure</td><td>±45 psf</td></tr>
+          <tr><td>Operation</td><td>Tilt-in (top of sash) for ventilation; Turn (full inswing) for full opening — single handle selection</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="tt3000.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+    </div><!-- /cat-windows -->
+
+    <!-- ═══════════════════════════════════════ DOORS ═══ -->
+    <div class="specs-category" id="cat-doors">
+      <div class="specs-category-title">Doors</div>
+
+      <!-- TD4800 -->
+      <div class="specs-product" id="td4800">
+        <div class="specs-product-code">TD4800</div>
+        <h2 class="specs-product-name">TD4800 Terrace Door</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>4-3/4"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Panel Width</td><td>Up to 48" per leaf</td></tr>
+          <tr><td>Maximum Height</td><td>96"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Locking</td><td>Multi-point locking system</td></tr>
+          <tr><td>Threshold</td><td>Low-profile; ADA-compliant option available</td></tr>
+          <tr><td>Design Pressure</td><td>±40 psf</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="td4800.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- SL4200 -->
+      <div class="specs-product" id="sl4200">
+        <div class="specs-product-code">SL4200</div>
+        <h2 class="specs-product-name">SL4200 Pocket Sliding Door</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>4-1/4"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Panel Width</td><td>72"</td></tr>
+          <tr><td>Maximum Height</td><td>108"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Track System</td><td>Concealed pocket track — panel disappears fully into wall cavity</td></tr>
+          <tr><td>Design Pressure</td><td>±35 psf</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="sl4200.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- PD4300 -->
+      <div class="specs-product" id="pd4300">
+        <div class="specs-product-code">PD4300</div>
+        <h2 class="specs-product-name">PD4300 Patio Sliding Door</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>4-5/16"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Panel Width</td><td>72"</td></tr>
+          <tr><td>Maximum Height</td><td>96"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Track / Rollers</td><td>Heavy-duty stainless steel roller system</td></tr>
+          <tr><td>Design Pressure</td><td>±30 psf</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="pd4300.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- LS9000 -->
+      <div class="specs-product" id="ls9000">
+        <div class="specs-product-code">LS9000</div>
+        <h2 class="specs-product-name">LS9000 Lift &amp; Slide Door</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>5-1/2"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Maximum Panel Width</td><td>96" per leaf</td></tr>
+          <tr><td>Maximum Height</td><td>120"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Mechanism</td><td>Precision lift hardware — handle rotation lifts panel onto stainless steel rollers</td></tr>
+          <tr><td>Design Pressure</td><td>±45 psf</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="ls9000.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- BF8100 -->
+      <div class="specs-product" id="bf8100">
+        <div class="specs-product-code">BF8100</div>
+        <h2 class="specs-product-name">BF8100 Bi-Fold Door (Thermal)</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>3-1/4"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Panel Width per Leaf</td><td>18" – 36"</td></tr>
+          <tr><td>Maximum Height</td><td>108"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break</td></tr>
+          <tr><td>Folding Configuration</td><td>2 – 6 panels; open left, right, or from center</td></tr>
+          <tr><td>Design Pressure</td><td>±30 psf</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="bf8100.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- BF6000 -->
+      <div class="specs-product" id="bf6000">
+        <div class="specs-product-code">BF6000</div>
+        <h2 class="specs-product-name">BF6000 Bi-Fold Door (Non-Thermal)</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>3-1/4"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Panel Width per Leaf</td><td>18" – 36"</td></tr>
+          <tr><td>Maximum Height</td><td>96"</td></tr>
+          <tr><td>Glazing</td><td>3/4" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>No</td></tr>
+          <tr><td>Folding Configuration</td><td>2 – 6 panels; open left, right, or from center</td></tr>
+          <tr><td>Design Pressure</td><td>±25 psf</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="bf6000.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+    </div><!-- /cat-doors -->
+
+    <!-- ═══════════════════════════════════════ STOREFRONT ═══ -->
+    <div class="specs-category" id="cat-storefront">
+      <div class="specs-category-title">Storefront</div>
+
+      <!-- SD4000 -->
+      <div class="specs-product" id="sd4000">
+        <div class="specs-product-code">SD4000</div>
+        <h2 class="specs-product-name">SD4000 Storefront Door</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>4"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Door Width</td><td>Up to 48"</td></tr>
+          <tr><td>Door Height</td><td>Up to 120"</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG)</td></tr>
+          <tr><td>Thermal Break</td><td>Optional</td></tr>
+          <tr><td>Door Closer</td><td>Concealed or surface-mounted</td></tr>
+          <tr><td>Hardware Grade</td><td>Grade 1 commercial</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="sd4000.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- HD6800 -->
+      <div class="specs-product" id="hd6800">
+        <div class="specs-product-code">HD6800</div>
+        <h2 class="specs-product-name">HD6800 Herculite Door</h2>
+        <table class="specs-table">
+          <tr><td>Frame Depth</td><td>6-3/4"</td></tr>
+          <tr><td>Glass Thickness</td><td>1/2" tempered or 1" IG</td></tr>
+          <tr><td>Door Width</td><td>Up to 60"</td></tr>
+          <tr><td>Door Height</td><td>Up to 120"</td></tr>
+          <tr><td>Thermal Break</td><td>Optional</td></tr>
+          <tr><td>Pivot System</td><td>Top and bottom pivot — heavy-duty</td></tr>
+          <tr><td>Hardware</td><td>Heavy-duty commercial grade</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="hd6800.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+    </div><!-- /cat-storefront -->
+
+    <!-- ═══════════════════════════════════════ CURTAIN WALL ═══ -->
+    <div class="specs-category" id="cat-curtainwall">
+      <div class="specs-category-title">Curtain Wall</div>
+
+      <!-- CW1100 -->
+      <div class="specs-product" id="cw1100">
+        <div class="specs-product-code">CW1100</div>
+        <h2 class="specs-product-name">CW1100 Curtain Wall</h2>
+        <table class="specs-table">
+          <tr><td>Mullion Depth</td><td>6"</td></tr>
+          <tr><td>Frame Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Glazing</td><td>1" Insulated Glass Unit (IG) — standard; vision, spandrel, and opaque infill compatible</td></tr>
+          <tr><td>Thermal Break</td><td>Yes — polyamide thermal break mullions</td></tr>
+          <tr><td>Wind Load Capacity</td><td>±75 psf</td></tr>
+          <tr><td>Maximum Span</td><td>Up to 20 ft between floor anchors</td></tr>
+          <tr><td>System Type</td><td>Stick-built (field-assembled mullions and transoms)</td></tr>
+          <tr><td>Sealant</td><td>Structural silicone glazing</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="cw1100.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+    </div><!-- /cat-curtainwall -->
+
+    <!-- ═══════════════════════════════════════ HANDRAIL ═══ -->
+    <div class="specs-category" id="cat-handrail">
+      <div class="specs-category-title">Handrail</div>
+
+      <!-- RL1100 -->
+      <div class="specs-product" id="rl1100">
+        <div class="specs-product-code">RL1100</div>
+        <h2 class="specs-product-name">RL1100 Base Shoe Railing</h2>
+        <table class="specs-table">
+          <tr><td>Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Glass Infill</td><td>1/2" or 5/8" tempered safety glass</td></tr>
+          <tr><td>Post / Rail Height</td><td>42" standard (custom available)</td></tr>
+          <tr><td>Base Shoe Width</td><td>2-1/2"</td></tr>
+          <tr><td>Concentrated Load</td><td>200 lbs at any point</td></tr>
+          <tr><td>Linear Load</td><td>50 lbs/ft along top rail</td></tr>
+          <tr><td>Finish</td><td>Clear anodize, bronze anodize, or powder coat</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="rl1100.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- RL1200 -->
+      <div class="specs-product" id="rl1200">
+        <div class="specs-product-code">RL1200</div>
+        <h2 class="specs-product-name">RL1200 Square Post Railing</h2>
+        <table class="specs-table">
+          <tr><td>Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Post Size</td><td>2" × 2" extruded square post</td></tr>
+          <tr><td>Post Height</td><td>42" standard (custom available)</td></tr>
+          <tr><td>Maximum Post Spacing</td><td>6 ft o.c.</td></tr>
+          <tr><td>Concentrated Load</td><td>200 lbs at any point</td></tr>
+          <tr><td>Linear Load</td><td>50 lbs/ft along top rail</td></tr>
+          <tr><td>Glass Infill</td><td>1/2" tempered safety glass</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="rl1200.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+    </div><!-- /cat-handrail -->
+
+    <!-- ═══════════════════════════════════════ LOUVERS ═══ -->
+    <div class="specs-category" id="cat-louvers">
+      <div class="specs-category-title">Louvers</div>
+
+      <!-- LV1000 -->
+      <div class="specs-product" id="lv1000">
+        <div class="specs-product-code">LV1000</div>
+        <h2 class="specs-product-name">LV1000 1" Louver</h2>
+        <table class="specs-table">
+          <tr><td>Blade Width</td><td>1"</td></tr>
+          <tr><td>Blade Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Frame Depth</td><td>3-5/8"</td></tr>
+          <tr><td>Free Area</td><td>~45%</td></tr>
+          <tr><td>Water Penetration</td><td>AMCA tested</td></tr>
+          <tr><td>Finish</td><td>Clear anodize, bronze anodize, or paint</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="lv1000.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+
+      <!-- LV2000 -->
+      <div class="specs-product" id="lv2000">
+        <div class="specs-product-code">LV2000</div>
+        <h2 class="specs-product-name">LV2000 2-1/2" Louver</h2>
+        <table class="specs-table">
+          <tr><td>Blade Width</td><td>2-1/2"</td></tr>
+          <tr><td>Blade Material</td><td>6063-T5 Aluminum</td></tr>
+          <tr><td>Frame Depth</td><td>4-1/2"</td></tr>
+          <tr><td>Free Area</td><td>~50%</td></tr>
+          <tr><td>Water Penetration</td><td>AMCA tested</td></tr>
+          <tr><td>Finish</td><td>Clear anodize, bronze anodize, or paint</td></tr>
+        </table>
+        <div class="specs-product-links">
+          <a href="lv2000.html">← Back to Product</a>
+          <a href="#specsTopNav" class="back-top">↑ Back to top</a>
+        </div>
+      </div>
+    </div><!-- /cat-louvers -->
+
+  </div><!-- /container -->
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><span class="footer-logo"><span class="logo-ct">CT</span> International Aluminum Corp</span><p>Premium aluminum solutions.</p></div><div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-map"><h4>Location</h4><iframe src="https://maps.google.com/maps?q=71+E+Industry+Ct,+Deer+Park,+NY+11729&output=embed" width="100%" height="155" style="border:0;border-radius:6px;opacity:0.85;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="footer-contact"><h4>Contact</h4><p>71 E Industry Ct<br>Deer Park, NY 11729</p><p>Tel: <a href="tel:+16319408188">(631) 940-8188</a><br>Fax: (631) 940-8190</p><p><a href="mailto:salesctwindows@gmail.com">salesctwindows@gmail.com</a></p></div></div><div class="footer-bottom"><p>&copy; 2026 CT International Aluminum Corp. All rights reserved.</p></div></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
